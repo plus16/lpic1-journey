@@ -8,3 +8,4 @@ Passar no LPIC-1 até outubro.
 - Bash
 - Networking
 - SSH
+# lpic1-journey
